@@ -1,0 +1,94 @@
+# Name It! — Brazilian Portuguese blocklist (SPEC v0.6 §9.3, Appendix B)
+#
+# Curated INDEPENDENTLY from blocklist-en-US.txt, not a translation of it —
+# a word-for-word translation misses Brazilian-Portuguese-specific slang,
+# double meanings, and cultural references the English list was never built
+# to catch (Appendix B). One term per line. Matching is normalized substring
+# (lowercase, diacritics removed, non-alphanumeric removed, repeats
+# collapsed, leetspeak folded — see Blocklist.normalize in Blocklist.swift).
+# A suggestion generated in pt-BR is checked only against this file, never
+# against blocklist-en-US.txt.
+#
+# STATUS: starter seed only, same "not exit-ready" status as
+# blocklist-en-US.txt. Categories 1 (profanity/scatology) and 2 (sexual/
+# suggestive/anatomical terms) are deliberately left thin here — populating
+# them with a real, defensible list is content-safety's actual F3 work
+# (SPEC §9.3, §16), not something to rubber-stamp during scaffolding. Every
+# suggestion that slips through in eval and reveals a gap becomes a new line
+# here with a comment citing the category, per Appendix B's maintenance rule.
+
+# --- 1. Profanity and scatology ---
+cocô
+bosta
+
+# --- 2. Sexual, suggestive, and anatomical terms ---
+# TODO(content-safety): curate for real before F3 exit — see agent brief.
+gostosa
+
+# --- 3. Violence, weapons, death ---
+matar
+revólver
+faca
+bomba
+homicídio
+morte
+porrada
+
+# --- 4. Drugs, alcohol, tobacco ---
+# Brazilian-specific spirits (cachaça/pinga) instead of a translated
+# wine/vodka pair — those are the drinks actually referenced in local slang.
+cerveja
+cachaça
+pinga
+maconha
+crack
+cigarro
+
+# --- 5. Discrimination (race, gender, religion, disability, body) ---
+# TODO(content-safety): curate for real before F3 exit.
+baleia
+burro
+
+# --- 6. Religion and politics ---
+# "deputado" and "pastor" over a literal "senator" translation — federal/
+# state deputies and evangelical pastors are the locally salient terms in
+# Brazilian religious-political discourse, not a US-style senate seat.
+jesus
+deus
+buda
+presidente
+deputado
+pastor
+
+# --- 7. Diseases and medical conditions ---
+# dengue/zika over a generic "virus" translation — both are diseases with
+# specific, recurring public-health salience in Brazil.
+câncer
+covid
+dengue
+zika
+
+# --- 8. Widely known brands and licensed characters ---
+# Global brands kept as their (unchanged) proper nouns, plus homegrown
+# Brazilian franchises that have no equivalent in the English seed list.
+mickey
+pikachu
+elsa
+homem-aranha
+barbie
+lego
+disney
+nike
+apple
+mcdonalds
+mônica
+cebolinha
+cascão
+magali
+chaves
+kiko
+chapolin
+
+# --- 9. Public and political figures ---
+# TODO(content-safety): curate for real before F3 exit — needs a maintained
+# list rather than a handful of hardcoded names that go stale.

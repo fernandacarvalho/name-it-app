@@ -1,0 +1,132 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Electric" : {
+      "comment" : "Trait.displayName — Energy group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Electric" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Elétrico" } }
+      }
+    },
+    "Sleepy" : {
+      "comment" : "Trait.displayName — Energy group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Sleepy" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Sonolento" } }
+      }
+    },
+    "Chill" : {
+      "comment" : "Trait.displayName — Energy group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Chill" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Tranquilo" } }
+      }
+    },
+    "Speedy" : {
+      "comment" : "Trait.displayName — Energy group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Speedy" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Veloz" } }
+      }
+    },
+    "Cuddly" : {
+      "comment" : "Trait.displayName — Heart group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Cuddly" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Fofo" } }
+      }
+    },
+    "Shy" : {
+      "comment" : "Trait.displayName — Heart group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Shy" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Tímido" } }
+      }
+    },
+    "Brave" : {
+      "comment" : "Trait.displayName — Heart group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Brave" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Corajoso" } }
+      }
+    },
+    "Protective" : {
+      "comment" : "Trait.displayName — Heart group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Protective" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Protetor" } }
+      }
+    },
+    "Playful" : {
+      "comment" : "Trait.displayName — Humor group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Playful" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Brincalhão" } }
+      }
+    },
+    "Clumsy" : {
+      "comment" : "Trait.displayName — Humor group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Clumsy" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Desastrado" } }
+      }
+    },
+    "Grumpy" : {
+      "comment" : "Trait.displayName — Humor group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Grumpy" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Resmungão" } }
+      }
+    },
+    "Hungry" : {
+      "comment" : "Trait.displayName — Humor group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Hungry" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Faminto" } }
+      }
+    },
+    "Dreamer" : {
+      "comment" : "Trait.displayName — Imagination group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Dreamer" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Sonhador" } }
+      }
+    },
+    "Magical" : {
+      "comment" : "Trait.displayName — Imagination group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Magical" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Mágico" } }
+      }
+    },
+    "Inventor" : {
+      "comment" : "Trait.displayName — Imagination group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Inventor" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Inventor" } }
+      }
+    },
+    "Explorer" : {
+      "comment" : "Trait.displayName — Imagination group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Explorer" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Explorador" } }
+      }
+    },
+    "Super Strong" : {
+      "comment" : "Trait.displayName — Extra group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Super Strong" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Superforte" } }
+      }
+    },
+    "Charming" : {
+      "comment" : "Trait.displayName — Extra group.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Charming" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Charmoso" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

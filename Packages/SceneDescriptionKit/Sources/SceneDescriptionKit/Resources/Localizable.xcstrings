@@ -1,0 +1,20 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Toy" : {
+      "comment" : "SubjectKind.displayName — WorkshopView type selector.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Toy" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Brinquedo" } }
+      }
+    },
+    "Pet" : {
+      "comment" : "SubjectKind.displayName — WorkshopView type selector.",
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Pet" } },
+        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "Animal de Estimação" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

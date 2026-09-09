@@ -1,0 +1,59 @@
+{
+  "" : {
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopFeature-primary.dia",
+    "emit-module-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopFeature-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopFeature-primary-emit-module.dia",
+    "pch" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopFeature-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopFeature-primary.swiftdeps"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/WorkshopFeature/Sources/WorkshopFeature/Domain/StartNamingUseCase.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/StartNamingUseCase.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/StartNamingUseCase.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/StartNamingUseCase.dia",
+    "index-unit-output-path" : "/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/StartNamingUseCase.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/StartNamingUseCase.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/StartNamingUseCase.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/StartNamingUseCase.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/StartNamingUseCase~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/WorkshopFeature/Sources/WorkshopFeature/Presentation/WorkshopPhase.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopPhase.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopPhase.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopPhase.dia",
+    "index-unit-output-path" : "/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopPhase.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopPhase.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopPhase.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopPhase.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopPhase~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/WorkshopFeature/Sources/WorkshopFeature/Presentation/WorkshopView.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopView.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopView.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopView.dia",
+    "index-unit-output-path" : "/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopView.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopView.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopView.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopView.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopView~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/WorkshopFeature/Sources/WorkshopFeature/Presentation/WorkshopViewModel.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopViewModel.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopViewModel.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopViewModel.dia",
+    "index-unit-output-path" : "/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopViewModel.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopViewModel.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopViewModel.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopViewModel.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopViewModel~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/WorkshopFeature/Sources/WorkshopFeature/WorkshopComposer.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopComposer.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopComposer.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopComposer.dia",
+    "index-unit-output-path" : "/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopComposer.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopComposer.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopComposer.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopComposer.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/WorkshopFeature.build/Debug-iphonesimulator/WorkshopFeature.build/Objects-normal/arm64/WorkshopComposer~partial.swiftmodule"
+  }
+}

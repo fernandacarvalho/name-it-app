@@ -1,0 +1,4 @@
+module ImagingKit {
+header "ImagingKit-Swift.h"
+export *
+}

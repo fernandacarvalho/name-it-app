@@ -1,0 +1,99 @@
+{
+  "" : {
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/SafetyKit-primary.dia",
+    "emit-module-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/SafetyKit-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/SafetyKit-primary-emit-module.dia",
+    "pch" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/SafetyKit-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/SafetyKit-primary.swiftdeps"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/DerivedSources/resource_bundle_accessor.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/resource_bundle_accessor.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/resource_bundle_accessor.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/resource_bundle_accessor.dia",
+    "index-unit-output-path" : "/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/resource_bundle_accessor.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/resource_bundle_accessor.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/resource_bundle_accessor.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/resource_bundle_accessor.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/resource_bundle_accessor~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SafetyKit/Sources/SafetyKit/Data/Blocklist.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Blocklist.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Blocklist.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Blocklist.dia",
+    "index-unit-output-path" : "/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Blocklist.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Blocklist.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Blocklist.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Blocklist.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Blocklist~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SafetyKit/Sources/SafetyKit/Data/FaceGuard.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuard.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuard.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuard.dia",
+    "index-unit-output-path" : "/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuard.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuard.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuard.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuard.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuard~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SafetyKit/Sources/SafetyKit/Data/NameFilter.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFilter.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFilter.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFilter.dia",
+    "index-unit-output-path" : "/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFilter.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFilter.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFilter.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFilter.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFilter~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SafetyKit/Sources/SafetyKit/Domain/FaceGuarding.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuarding.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuarding.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuarding.dia",
+    "index-unit-output-path" : "/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuarding.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuarding.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuarding.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuarding.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/FaceGuarding~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SafetyKit/Sources/SafetyKit/Domain/NameFiltering.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFiltering.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFiltering.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFiltering.dia",
+    "index-unit-output-path" : "/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFiltering.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFiltering.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFiltering.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFiltering.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/NameFiltering~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SafetyKit/Sources/SafetyKit/Domain/StructuralValidator.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/StructuralValidator.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/StructuralValidator.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/StructuralValidator.dia",
+    "index-unit-output-path" : "/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/StructuralValidator.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/StructuralValidator.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/StructuralValidator.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/StructuralValidator.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/StructuralValidator~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SafetyKit/Sources/SafetyKit/Domain/Suggestion.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Suggestion.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Suggestion.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Suggestion.dia",
+    "index-unit-output-path" : "/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Suggestion.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Suggestion.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Suggestion.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Suggestion.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/Suggestion~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SafetyKit/Sources/SafetyKit/SafetyKitFactory.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/SafetyKitFactory.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/SafetyKitFactory.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/SafetyKitFactory.dia",
+    "index-unit-output-path" : "/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/SafetyKitFactory.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/SafetyKitFactory.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/SafetyKitFactory.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/SafetyKitFactory.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SafetyKit.build/Debug-iphonesimulator/SafetyKit.build/Objects-normal/arm64/SafetyKitFactory~partial.swiftmodule"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "" : {
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameIt.build/Objects-normal/arm64/NameIt-primary.dia",
+    "emit-module-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameIt.build/Objects-normal/arm64/NameIt-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameIt.build/Objects-normal/arm64/NameIt-primary-emit-module.dia",
+    "pch" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameIt.build/Objects-normal/arm64/NameIt-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameIt.build/Objects-normal/arm64/NameIt-primary.swiftdeps"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/Sources/App/NameItApp.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameIt.build/Objects-normal/arm64/NameItApp.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameIt.build/Objects-normal/arm64/NameItApp.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameIt.build/Objects-normal/arm64/NameItApp.dia",
+    "index-unit-output-path" : "/NameIt.build/Debug-iphonesimulator/NameIt.build/Objects-normal/arm64/NameItApp.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameIt.build/Objects-normal/arm64/NameItApp.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameIt.build/Objects-normal/arm64/NameItApp.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameIt.build/Objects-normal/arm64/NameItApp.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameIt.build/Objects-normal/arm64/NameItApp~partial.swiftmodule"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "" : {
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/AvailabilityKit-primary.dia",
+    "emit-module-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/AvailabilityKit-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/AvailabilityKit-primary-emit-module.dia",
+    "pch" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/AvailabilityKit-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/AvailabilityKit-primary.swiftdeps"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/AvailabilityKit/Sources/AvailabilityKit/AvailabilityKitFactory.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/AvailabilityKitFactory.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/AvailabilityKitFactory.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/AvailabilityKitFactory.dia",
+    "index-unit-output-path" : "/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/AvailabilityKitFactory.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/AvailabilityKitFactory.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/AvailabilityKitFactory.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/AvailabilityKitFactory.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/AvailabilityKitFactory~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/AvailabilityKit/Sources/AvailabilityKit/Data/LiveModelAvailabilityProvider.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/LiveModelAvailabilityProvider.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/LiveModelAvailabilityProvider.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/LiveModelAvailabilityProvider.dia",
+    "index-unit-output-path" : "/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/LiveModelAvailabilityProvider.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/LiveModelAvailabilityProvider.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/LiveModelAvailabilityProvider.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/LiveModelAvailabilityProvider.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/LiveModelAvailabilityProvider~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/AvailabilityKit/Sources/AvailabilityKit/Domain/ModelAvailabilityProviding.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelAvailabilityProviding.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelAvailabilityProviding.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelAvailabilityProviding.dia",
+    "index-unit-output-path" : "/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelAvailabilityProviding.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelAvailabilityProviding.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelAvailabilityProviding.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelAvailabilityProviding.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelAvailabilityProviding~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/AvailabilityKit/Sources/AvailabilityKit/Domain/ModelState.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelState.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelState.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelState.dia",
+    "index-unit-output-path" : "/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelState.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelState.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelState.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelState.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AvailabilityKit.build/Debug-iphonesimulator/AvailabilityKit.build/Objects-normal/arm64/ModelState~partial.swiftmodule"
+  }
+}

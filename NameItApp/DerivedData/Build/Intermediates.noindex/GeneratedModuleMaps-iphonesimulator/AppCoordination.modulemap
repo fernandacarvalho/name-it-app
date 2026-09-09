@@ -1,0 +1,4 @@
+module AppCoordination {
+header "AppCoordination-Swift.h"
+export *
+}

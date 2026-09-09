@@ -1,0 +1,4 @@
+module SceneDescriptionKit {
+header "SceneDescriptionKit-Swift.h"
+export *
+}

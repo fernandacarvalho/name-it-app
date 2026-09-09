@@ -1,0 +1,99 @@
+{
+  "" : {
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriptionKit-primary.dia",
+    "emit-module-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriptionKit-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriptionKit-primary-emit-module.dia",
+    "pch" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriptionKit-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriptionKit-primary.swiftdeps"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SceneDescriptionKit/Sources/SceneDescriptionKit/Data/MultimodalDescriber.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/MultimodalDescriber.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/MultimodalDescriber.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/MultimodalDescriber.dia",
+    "index-unit-output-path" : "/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/MultimodalDescriber.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/MultimodalDescriber.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/MultimodalDescriber.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/MultimodalDescriber.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/MultimodalDescriber~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SceneDescriptionKit/Sources/SceneDescriptionKit/Data/SubjectClassifier.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifier.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifier.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifier.dia",
+    "index-unit-output-path" : "/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifier.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifier.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifier.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifier.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifier~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SceneDescriptionKit/Sources/SceneDescriptionKit/Data/VisionClassification.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionClassification.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionClassification.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionClassification.dia",
+    "index-unit-output-path" : "/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionClassification.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionClassification.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionClassification.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionClassification.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionClassification~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SceneDescriptionKit/Sources/SceneDescriptionKit/Data/VisionDescriber.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionDescriber.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionDescriber.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionDescriber.dia",
+    "index-unit-output-path" : "/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionDescriber.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionDescriber.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionDescriber.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionDescriber.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/VisionDescriber~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SceneDescriptionKit/Sources/SceneDescriptionKit/Domain/SceneDescriber.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriber.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriber.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriber.dia",
+    "index-unit-output-path" : "/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriber.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriber.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriber.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriber.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriber~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SceneDescriptionKit/Sources/SceneDescriptionKit/Domain/SceneDescription.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescription.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescription.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescription.dia",
+    "index-unit-output-path" : "/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescription.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescription.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescription.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescription.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescription~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SceneDescriptionKit/Sources/SceneDescriptionKit/Domain/SubjectClassifying.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifying.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifying.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifying.dia",
+    "index-unit-output-path" : "/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifying.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifying.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifying.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifying.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectClassifying~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SceneDescriptionKit/Sources/SceneDescriptionKit/Domain/SubjectKind.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectKind.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectKind.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectKind.dia",
+    "index-unit-output-path" : "/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectKind.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectKind.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectKind.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectKind.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SubjectKind~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/SceneDescriptionKit/Sources/SceneDescriptionKit/SceneDescriptionKitFactory.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriptionKitFactory.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriptionKitFactory.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriptionKitFactory.dia",
+    "index-unit-output-path" : "/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriptionKitFactory.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriptionKitFactory.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriptionKitFactory.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriptionKitFactory.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/SceneDescriptionKit.build/Debug-iphonesimulator/SceneDescriptionKit.build/Objects-normal/arm64/SceneDescriptionKitFactory~partial.swiftmodule"
+  }
+}

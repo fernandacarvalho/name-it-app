@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/AppCoordination-primary.dia",
+    "emit-module-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/AppCoordination-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/AppCoordination-primary-emit-module.dia",
+    "pch" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/AppCoordination-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/AppCoordination-primary.swiftdeps"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/AppCoordination/Sources/AppCoordination/AppCoordinator.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/AppCoordinator.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/AppCoordinator.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/AppCoordinator.dia",
+    "index-unit-output-path" : "/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/AppCoordinator.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/AppCoordinator.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/AppCoordinator.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/AppCoordinator.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/AppCoordinator~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/AppCoordination/Sources/AppCoordination/RootComposer.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/RootComposer.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/RootComposer.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/RootComposer.dia",
+    "index-unit-output-path" : "/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/RootComposer.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/RootComposer.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/RootComposer.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/RootComposer.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/AppCoordination.build/Debug-iphonesimulator/AppCoordination.build/Objects-normal/arm64/RootComposer~partial.swiftmodule"
+  }
+}

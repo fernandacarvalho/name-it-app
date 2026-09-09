@@ -1,0 +1,4 @@
+module ResultFeature {
+header "ResultFeature-Swift.h"
+export *
+}

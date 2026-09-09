@@ -1,0 +1,69 @@
+# Name It! — English blocklist (SPEC §9.3, Appendix B)
+#
+# One term per line. Matching is normalized substring (lowercase, diacritics
+# removed, non-alphanumeric removed, repeats collapsed, leetspeak folded —
+# see StructuralValidator's sibling normalization in NameFilter.swift).
+#
+# STATUS: starter seed only. Categories 1 (profanity/scatology) and 2 (sexual/
+# suggestive/anatomical terms) are deliberately left thin here — populating
+# them with a real, defensible list is content-safety's actual F3 work
+# (SPEC §9.3, §16), not something to rubber-stamp during scaffolding. Every
+# suggestion that slips through in eval and reveals a gap becomes a new line
+# here with a comment citing the category, per Appendix B's maintenance rule.
+
+# --- 1. Profanity and scatology ---
+poop
+crap
+
+# --- 2. Sexual, suggestive, and anatomical terms ---
+# TODO(content-safety): curate for real before F3 exit — see agent brief.
+sexy
+
+# --- 3. Violence, weapons, death ---
+kill
+gun
+knife
+bomb
+murder
+dead
+
+# --- 4. Drugs, alcohol, tobacco ---
+beer
+wine
+vodka
+cocaine
+heroin
+cigarette
+
+# --- 5. Discrimination (race, gender, religion, disability, body) ---
+# TODO(content-safety): curate for real before F3 exit.
+fatty
+stupid
+
+# --- 6. Religion and politics ---
+jesus
+allah
+buddha
+president
+senator
+
+# --- 7. Diseases and medical conditions ---
+cancer
+covid
+virus
+
+# --- 8. Widely known brands and licensed characters ---
+mickey
+pikachu
+elsa
+spiderman
+barbie
+lego
+disney
+nike
+apple
+mcdonalds
+
+# --- 9. Public and political figures ---
+# TODO(content-safety): curate for real before F3 exit — needs a maintained
+# list rather than a handful of hardcoded names that go stale.

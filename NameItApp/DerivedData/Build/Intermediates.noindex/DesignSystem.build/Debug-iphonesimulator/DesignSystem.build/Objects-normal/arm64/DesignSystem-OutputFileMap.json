@@ -1,0 +1,19 @@
+{
+  "" : {
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/DesignSystem.build/Debug-iphonesimulator/DesignSystem.build/Objects-normal/arm64/DesignSystem-primary.dia",
+    "emit-module-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/DesignSystem.build/Debug-iphonesimulator/DesignSystem.build/Objects-normal/arm64/DesignSystem-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/DesignSystem.build/Debug-iphonesimulator/DesignSystem.build/Objects-normal/arm64/DesignSystem-primary-emit-module.dia",
+    "pch" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/DesignSystem.build/Debug-iphonesimulator/DesignSystem.build/Objects-normal/arm64/DesignSystem-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/DesignSystem.build/Debug-iphonesimulator/DesignSystem.build/Objects-normal/arm64/DesignSystem-primary.swiftdeps"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/DesignSystem/Sources/DesignSystem/DesignTokens.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/DesignSystem.build/Debug-iphonesimulator/DesignSystem.build/Objects-normal/arm64/DesignTokens.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/DesignSystem.build/Debug-iphonesimulator/DesignSystem.build/Objects-normal/arm64/DesignTokens.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/DesignSystem.build/Debug-iphonesimulator/DesignSystem.build/Objects-normal/arm64/DesignTokens.dia",
+    "index-unit-output-path" : "/DesignSystem.build/Debug-iphonesimulator/DesignSystem.build/Objects-normal/arm64/DesignTokens.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/DesignSystem.build/Debug-iphonesimulator/DesignSystem.build/Objects-normal/arm64/DesignTokens.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/DesignSystem.build/Debug-iphonesimulator/DesignSystem.build/Objects-normal/arm64/DesignTokens.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/DesignSystem.build/Debug-iphonesimulator/DesignSystem.build/Objects-normal/arm64/DesignTokens.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/DesignSystem.build/Debug-iphonesimulator/DesignSystem.build/Objects-normal/arm64/DesignTokens~partial.swiftmodule"
+  }
+}

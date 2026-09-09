@@ -1,0 +1,4 @@
+module GenerationKit {
+header "GenerationKit-Swift.h"
+export *
+}

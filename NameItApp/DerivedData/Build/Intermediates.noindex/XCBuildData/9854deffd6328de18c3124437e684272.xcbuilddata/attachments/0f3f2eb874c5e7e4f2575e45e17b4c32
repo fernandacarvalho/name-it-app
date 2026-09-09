@@ -1,0 +1,59 @@
+{
+  "" : {
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultFeature-primary.dia",
+    "emit-module-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultFeature-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultFeature-primary-emit-module.dia",
+    "pch" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultFeature-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultFeature-primary.swiftdeps"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/ResultFeature/Sources/ResultFeature/Domain/RegenerateNamesUseCase.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/RegenerateNamesUseCase.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/RegenerateNamesUseCase.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/RegenerateNamesUseCase.dia",
+    "index-unit-output-path" : "/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/RegenerateNamesUseCase.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/RegenerateNamesUseCase.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/RegenerateNamesUseCase.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/RegenerateNamesUseCase.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/RegenerateNamesUseCase~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/ResultFeature/Sources/ResultFeature/Presentation/IDCardView.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/IDCardView.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/IDCardView.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/IDCardView.dia",
+    "index-unit-output-path" : "/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/IDCardView.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/IDCardView.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/IDCardView.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/IDCardView.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/IDCardView~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/ResultFeature/Sources/ResultFeature/Presentation/ResultView.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultView.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultView.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultView.dia",
+    "index-unit-output-path" : "/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultView.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultView.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultView.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultView.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultView~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/ResultFeature/Sources/ResultFeature/Presentation/ResultViewModel.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultViewModel.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultViewModel.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultViewModel.dia",
+    "index-unit-output-path" : "/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultViewModel.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultViewModel.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultViewModel.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultViewModel.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultViewModel~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/ResultFeature/Sources/ResultFeature/ResultComposer.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultComposer.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultComposer.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultComposer.dia",
+    "index-unit-output-path" : "/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultComposer.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultComposer.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultComposer.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultComposer.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/ResultFeature.build/Debug-iphonesimulator/ResultFeature.build/Objects-normal/arm64/ResultComposer~partial.swiftmodule"
+  }
+}

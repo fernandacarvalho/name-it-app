@@ -1,0 +1,142 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "\"%@\"" : {
+      "comment" : "ResultView card — suggestion.reason wrapped in quotes. The %@ is the model-generated reason text (never itself translated here; only the quote-mark literals are UI copy).",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"%@\""
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"%@\""
+          }
+        }
+      }
+    },
+    "Characteristics" : {
+      "comment" : "IDCardView section header above the trait list.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Characteristics"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Características"
+          }
+        }
+      }
+    },
+    "Getting more names, please wait" : {
+      "comment" : "Accessibility label for the More Names button while regeneration is in flight.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getting more names, please wait"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscando mais nomes, aguarde"
+          }
+        }
+      }
+    },
+    "More names" : {
+      "comment" : "ResultView regenerate button.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "More names"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mais nomes"
+          }
+        }
+      }
+    },
+    "Pet ID Card" : {
+      "comment" : "IDCardView title when outcome.request.kind == .pet.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pet ID Card"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carteirinha do Pet"
+          }
+        }
+      }
+    },
+    "Start over" : {
+      "comment" : "ResultView destructive button that restarts the flow.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start over"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recomeçar"
+          }
+        }
+      }
+    },
+    "That one was tough! Let's try again?" : {
+      "comment" : "ResultViewModel.errorMessage — shown when moreNames() throws.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "That one was tough! Let's try again?"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Essa foi difícil! Vamos tentar de novo?"
+          }
+        }
+      }
+    },
+    "Toy ID Card" : {
+      "comment" : "IDCardView title when outcome.request.kind == .toy.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toy ID Card"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carteirinha do Brinquedo"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

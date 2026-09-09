@@ -1,0 +1,19 @@
+{
+  "" : {
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameItUITests.build/Objects-normal/arm64/NameItUITests-primary.dia",
+    "emit-module-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameItUITests.build/Objects-normal/arm64/NameItUITests-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameItUITests.build/Objects-normal/arm64/NameItUITests-primary-emit-module.dia",
+    "pch" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameItUITests.build/Objects-normal/arm64/NameItUITests-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameItUITests.build/Objects-normal/arm64/NameItUITests-primary.swiftdeps"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/NameItUITests/NoTypingFieldsUITests.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameItUITests.build/Objects-normal/arm64/NoTypingFieldsUITests.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameItUITests.build/Objects-normal/arm64/NoTypingFieldsUITests.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameItUITests.build/Objects-normal/arm64/NoTypingFieldsUITests.dia",
+    "index-unit-output-path" : "/NameIt.build/Debug-iphonesimulator/NameItUITests.build/Objects-normal/arm64/NoTypingFieldsUITests.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameItUITests.build/Objects-normal/arm64/NoTypingFieldsUITests.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameItUITests.build/Objects-normal/arm64/NoTypingFieldsUITests.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameItUITests.build/Objects-normal/arm64/NoTypingFieldsUITests.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/NameIt.build/Debug-iphonesimulator/NameItUITests.build/Objects-normal/arm64/NoTypingFieldsUITests~partial.swiftmodule"
+  }
+}

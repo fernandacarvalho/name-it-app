@@ -1,0 +1,85 @@
+name: NameIt
+options:
+  bundleIdPrefix: com.nameit
+  developmentLanguage: en
+configs:
+  Debug: debug
+  Release: release
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "26.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+packages:
+  DesignSystem:
+    path: ../Packages/DesignSystem
+  AvailabilityKit:
+    path: ../Packages/AvailabilityKit
+  ImagingKit:
+    path: ../Packages/ImagingKit
+  SceneDescriptionKit:
+    path: ../Packages/SceneDescriptionKit
+  SafetyKit:
+    path: ../Packages/SafetyKit
+  GenerationKit:
+    path: ../Packages/GenerationKit
+  AppCoordination:
+    path: ../Packages/AppCoordination
+  WorkshopFeature:
+    path: ../Packages/WorkshopFeature
+  ResultFeature:
+    path: ../Packages/ResultFeature
+  TestSupport:
+    path: ../Packages/TestSupport
+targets:
+  NameIt:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: Sources/App
+    info:
+      path: Info.plist
+      properties:
+        NSCameraUsageDescription: "Name It! uses your camera to photograph your toy or pet so it can invent a name for it. Photos never leave your device."
+        UILaunchScreen: {}
+        CFBundleDisplayName: "Name It!"
+        # v0.6 bilingual redirect (SPEC §12, §14.0): declares pt-BR as a
+        # supported/known localization region so the OS lists it in
+        # Settings > Language & Region and App Store Connect picks it up.
+        # This is independent of UI-locale resolution itself, which happens
+        # automatically via Xcode String Catalogs once ui-screens adds the
+        # pt-BR translations to Localizable.xcstrings.
+        CFBundleLocalizations:
+          - en
+          - pt-BR
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nameit.app
+        PRODUCT_NAME: "Name It!"
+        DEVELOPMENT_ASSET_PATHS: ""
+    dependencies:
+      - package: AppCoordination
+  NameItUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: NameItUITests
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: NameIt
+    dependencies:
+      - target: NameIt
+schemes:
+  NameIt:
+    build:
+      targets:
+        NameIt: all
+        NameItUITests: test
+    test:
+      targets:
+        - NameItUITests
+    run:
+      config: Debug

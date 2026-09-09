@@ -1,0 +1,4 @@
+module AvailabilityKit {
+header "AvailabilityKit-Swift.h"
+export *
+}

@@ -1,0 +1,4 @@
+module SafetyKit {
+header "SafetyKit-Swift.h"
+export *
+}

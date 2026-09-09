@@ -1,0 +1,4 @@
+module WorkshopFeature {
+header "WorkshopFeature-Swift.h"
+export *
+}

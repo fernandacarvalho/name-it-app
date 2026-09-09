@@ -1,0 +1,99 @@
+{
+  "" : {
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/GenerationKit-primary.dia",
+    "emit-module-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/GenerationKit-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/GenerationKit-primary-emit-module.dia",
+    "pch" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/GenerationKit-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/GenerationKit-primary.swiftdeps"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/GenerationKit/Sources/GenerationKit/Data/FoundationModelsEngine.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/FoundationModelsEngine.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/FoundationModelsEngine.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/FoundationModelsEngine.dia",
+    "index-unit-output-path" : "/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/FoundationModelsEngine.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/FoundationModelsEngine.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/FoundationModelsEngine.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/FoundationModelsEngine.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/FoundationModelsEngine~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/GenerationKit/Sources/GenerationKit/Data/Instructions.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Instructions.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Instructions.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Instructions.dia",
+    "index-unit-output-path" : "/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Instructions.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Instructions.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Instructions.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Instructions.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Instructions~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/GenerationKit/Sources/GenerationKit/Data/MockEngine.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/MockEngine.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/MockEngine.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/MockEngine.dia",
+    "index-unit-output-path" : "/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/MockEngine.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/MockEngine.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/MockEngine.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/MockEngine.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/MockEngine~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/GenerationKit/Sources/GenerationKit/Domain/NameEngine.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NameEngine.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NameEngine.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NameEngine.dia",
+    "index-unit-output-path" : "/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NameEngine.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NameEngine.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NameEngine.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NameEngine.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NameEngine~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/GenerationKit/Sources/GenerationKit/Domain/NamingOutcome.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingOutcome.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingOutcome.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingOutcome.dia",
+    "index-unit-output-path" : "/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingOutcome.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingOutcome.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingOutcome.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingOutcome.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingOutcome~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/GenerationKit/Sources/GenerationKit/Domain/NamingRequest.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingRequest.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingRequest.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingRequest.dia",
+    "index-unit-output-path" : "/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingRequest.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingRequest.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingRequest.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingRequest.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/NamingRequest~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/GenerationKit/Sources/GenerationKit/Domain/Suggestion.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Suggestion.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Suggestion.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Suggestion.dia",
+    "index-unit-output-path" : "/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Suggestion.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Suggestion.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Suggestion.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Suggestion.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Suggestion~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/GenerationKit/Sources/GenerationKit/Domain/Trait.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Trait.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Trait.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Trait.dia",
+    "index-unit-output-path" : "/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Trait.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Trait.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Trait.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Trait.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/Trait~partial.swiftmodule"
+  },
+  "/Users/fernandacarvalho/APPS/name-it-app/Packages/GenerationKit/Sources/GenerationKit/GenerationKitFactory.swift" : {
+    "const-values" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/GenerationKitFactory.swiftconstvalues",
+    "dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/GenerationKitFactory.d",
+    "diagnostics" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/GenerationKitFactory.dia",
+    "index-unit-output-path" : "/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/GenerationKitFactory.o",
+    "llvm-bc" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/GenerationKitFactory.bc",
+    "object" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/GenerationKitFactory.o",
+    "swift-dependencies" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/GenerationKitFactory.swiftdeps",
+    "swiftmodule" : "/Users/fernandacarvalho/APPS/name-it-app/NameItApp/DerivedData/Build/Intermediates.noindex/GenerationKit.build/Debug-iphonesimulator/GenerationKit.build/Objects-normal/arm64/GenerationKitFactory~partial.swiftmodule"
+  }
+}

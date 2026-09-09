@@ -1,0 +1,159 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Choose" : {
+      "comment" : "Label on the photo-picker overlay shown before a photo is chosen (WorkshopView, State A).",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escolher"
+          }
+        }
+      }
+    },
+    "NAME IT!" : {
+      "comment" : "WorkshopViewModel.nameItButtonTitle — enabled, ready-to-generate state.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NAME IT!"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BATIZAR!"
+          }
+        }
+      }
+    },
+    "Naming, please wait" : {
+      "comment" : "Accessibility label for the NAME IT! button while generation is in flight.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naming, please wait"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batizando, aguarde"
+          }
+        }
+      }
+    },
+    "Naming..." : {
+      "comment" : "WorkshopViewModel.nameItButtonTitle — generating state.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naming..."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Batizando..."
+          }
+        }
+      }
+    },
+    "OK" : {
+      "comment" : "Dismiss button on the generic error alert.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Oops!" : {
+      "comment" : "Generic error alert title (WorkshopView).",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oops!"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ops!"
+          }
+        }
+      }
+    },
+    "Pick at least 1 thing about it" : {
+      "comment" : "WorkshopViewModel.nameItButtonTitle — disabled, not-enough-traits state.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick at least 1 thing about it"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escolha pelo menos 1 característica"
+          }
+        }
+      }
+    },
+    "That one was tough! Let's try again?" : {
+      "comment" : "WorkshopViewModel.errorMessage — shown when nameIt() throws.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "That one was tough! Let's try again?"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Essa foi difícil! Vamos tentar de novo?"
+          }
+        }
+      }
+    },
+    "Type" : {
+      "comment" : "Accessibility label for the toy/pet segmented type selector (WorkshopView). Not shown visually in .segmented style, but read by VoiceOver.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Type"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tipo"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
